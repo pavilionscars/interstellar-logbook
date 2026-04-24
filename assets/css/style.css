@@ -1,0 +1,301 @@
+/* ==========================================================
+   iStarBook Birthday - Custom Styles
+   Yang dihandle Tailwind: layout, spacing, warna dasar
+   Yang dihandle file ini: animasi, pattern, effect kompleks
+   ========================================================== */
+
+/* Reset body font */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #B8DC7E 0%, #D9E9B2 100%);
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* ==========================================================
+   DOT PATTERN BACKGROUND (bintang-bintang putih seperti gambar)
+   ========================================================== */
+.dot-pattern {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(255,255,255,0.6) 2px, transparent 3px),
+    radial-gradient(circle at 85% 25%, rgba(255,255,255,0.6) 2px, transparent 3px),
+    radial-gradient(circle at 45% 45%, rgba(255,255,255,0.6) 2px, transparent 3px),
+    radial-gradient(circle at 75% 75%, rgba(255,255,255,0.6) 2px, transparent 3px),
+    radial-gradient(circle at 25% 85%, rgba(255,255,255,0.6) 2px, transparent 3px),
+    radial-gradient(circle at 55% 15%, rgba(255,255,255,0.5) 1.5px, transparent 2px),
+    radial-gradient(circle at 95% 55%, rgba(255,255,255,0.5) 1.5px, transparent 2px),
+    linear-gradient(180deg, #B8DC7E 0%, #D9E9B2 100%);
+  background-size: 80px 80px, 80px 80px, 80px 80px, 80px 80px, 80px 80px, 60px 60px, 60px 60px, 100% 100%;
+}
+
+/* ==========================================================
+   SCREEN DISPLAY (Windows XP bliss wallpaper)
+   ========================================================== */
+.screen-display {
+  background: linear-gradient(180deg, #7AB8E0 0%, #A9D4EF 60%, #9BC76E 100%);
+}
+
+/* ==========================================================
+   KEYBOARD KEYS
+   ========================================================== */
+.keyboard-key {
+  background: white;
+  width: 10%;
+  aspect-ratio: 1;
+  border-radius: 3px;
+  border: 0.5px solid #C9C6BC;
+  box-shadow: inset 0 -1px 0 rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  color: #888780;
+  font-weight: 500;
+}
+
+.keyboard-key-mid {
+  background: white;
+  width: 12%;
+  aspect-ratio: 2/1;
+  border-radius: 3px;
+  border: 0.5px solid #C9C6BC;
+  box-shadow: inset 0 -1px 0 rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 7px;
+  color: #888780;
+  font-weight: 500;
+}
+
+.keyboard-key-wide {
+  background: white;
+  width: 14%;
+  aspect-ratio: 2/1;
+  border-radius: 3px;
+  border: 0.5px solid #C9C6BC;
+  box-shadow: inset 0 -1px 0 rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 7px;
+  color: #888780;
+  font-weight: 500;
+}
+
+.keyboard-space {
+  background: white;
+  width: 42%;
+  aspect-ratio: 8/1;
+  border-radius: 3px;
+  border: 0.5px solid #C9C6BC;
+  box-shadow: inset 0 -1px 0 rgba(0,0,0,0.08);
+}
+
+/* ==========================================================
+   SHAKE ANIMATION (untuk screen saat password salah)
+   ========================================================== */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+.screen-error {
+  background: linear-gradient(180deg, #E24B4A 0%, #F09595 60%, #F0997B 100%) !important;
+}
+
+/* ==========================================================
+   SPARKLES (bintang-bintang floating)
+   ========================================================== */
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.8; }
+  50% { transform: translateY(-20px) rotate(15deg); opacity: 1; }
+}
+
+.sparkle {
+  position: absolute;
+  font-size: 20px;
+  color: white;
+  pointer-events: none;
+  opacity: 0.8;
+  animation: float 3s ease-in-out infinite;
+  z-index: 1;
+}
+
+.sparkle-1 { top: 10%; left: 8%; animation-delay: 0s; }
+.sparkle-2 { top: 25%; right: 12%; animation-delay: 0.7s; color: #E24B4A; }
+.sparkle-3 { bottom: 30%; left: 10%; animation-delay: 1.4s; color: #FFC700; }
+.sparkle-4 { bottom: 15%; right: 8%; animation-delay: 2.1s; }
+
+/* ==========================================================
+   KISSMARK STICKERS (ala Bratz magazine)
+   ========================================================== */
+.kissmark {
+  position: absolute;
+  font-size: 28px;
+  z-index: 2;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.15));
+  pointer-events: none;
+}
+
+.kiss-1 { top: 80px; left: 8px; transform: rotate(-20deg); }
+.kiss-2 { top: 200px; right: 8px; transform: rotate(25deg); }
+.kiss-3 { bottom: 400px; left: 5px; transform: rotate(15deg); }
+.kiss-4 { bottom: 150px; right: 10px; transform: rotate(-15deg); }
+
+/* Question mark bubbles */
+.question-bubble {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  background: white;
+  border: 2.5px solid #E24B4A;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #E24B4A;
+  font-weight: 700;
+  font-size: 20px;
+  font-family: 'Fredoka', sans-serif;
+  z-index: 2;
+  box-shadow: 0 2px 0 #A32D2D;
+}
+
+.q-1 { top: 120px; right: 12px; }
+.q-2 { top: 280px; left: 10px; }
+
+/* ==========================================================
+   CROSSWORD GRID
+   ========================================================== */
+#crosswordGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  background: #E24B4A;
+  padding: 2px;
+  border-radius: 4px;
+}
+
+.cw-cell {
+  aspect-ratio: 1;
+  background: white;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cw-cell input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: #E24B4A;
+  text-transform: uppercase;
+  background: transparent;
+  font-family: 'Fredoka', sans-serif;
+  padding: 0;
+}
+
+.cw-cell input:focus {
+  background: #FBEAF0;
+}
+
+.cw-cell.blocked {
+  background: #E24B4A;
+}
+
+.cw-cell.heart::before {
+  content: "♡";
+  position: absolute;
+  color: #F4C0D1;
+  font-size: 16px;
+  pointer-events: none;
+  opacity: 0.5;
+  z-index: 1;
+}
+
+.cw-cell .cell-num {
+  position: absolute;
+  top: 1px;
+  left: 2px;
+  font-size: 8px;
+  color: #E24B4A;
+  font-weight: 600;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.cw-cell.correct {
+  background: #C0DD97;
+}
+
+.cw-cell.correct input {
+  color: #3B6D11;
+}
+
+.cw-cell.wrong {
+  background: #F4C0D1;
+  animation: shake 0.3s;
+}
+
+/* Clue number badge */
+.clue-num {
+  background: #E24B4A;
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 50%;
+  min-width: 18px;
+  text-align: center;
+  flex-shrink: 0;
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* ==========================================================
+   CONFETTI
+   ========================================================== */
+.confetti-piece {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  top: -20px;
+  animation: confetti-fall 3s linear forwards;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-20px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* ==========================================================
+   LAPTOP HOVER EFFECT
+   ========================================================== */
+.laptop-screen, .laptop-keyboard {
+  transition: transform 0.3s ease;
+}
+
+/* ==========================================================
+   RESPONSIVE - pastikan di HP pas
+   ========================================================== */
+@media (max-width: 400px) {
+  .sparkle { font-size: 16px; }
+  .kissmark { font-size: 24px; }
+  .question-bubble { width: 28px; height: 28px; font-size: 16px; }
+}

@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Happy Birthday My Beloved, Yiyi. ♡</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Caveat:wght@400;500;600;700&family=Poppins:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Konfigurasi warna custom Tailwind -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              apple: {
+                red: "#E24B4A",
+                darkred: "#A32D2D",
+                pink: "#FBEAF0",
+                lightpink: "#FEF7FB",
+                deeppink: "#993556",
+                text: "#4B1528",
+              },
+              lime: {
+                bg: "#B8DC7E",
+                light: "#D9E9B2",
+                leaf: "#3B6D11",
+              },
+            },
+            fontFamily: {
+              bubbly: ["Fredoka", "sans-serif"],
+              script: ["Caveat", "cursive"],
+              sans: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-sans overflow-x-hidden">
+    <!-- Background dengan polka dots -->
+    <div
+      class="min-h-screen dot-pattern flex flex-col items-center justify-center p-4 py-8 relative"
+    >
+      <!-- Header text -->
+      <div class="text-center mb-4 relative z-10">
+        <p class="text-xs text-lime-leaf tracking-[3px] font-medium mb-2">
+          ♡ special for your birthday loveexist.com ♡
+        </p>
+
+        <!-- Logo iStarBook -->
+        <div
+          class="inline-flex items-center gap-2 bg-apple-red text-white text-3xl md:text-4xl font-bubbly font-semibold italic px-6 py-2 rounded-3xl border-[3px] border-white shadow-[0_4px_0_#A32D2D] relative"
+        >
+          <span class="relative">
+            <!-- Apple icon kecil -->
+            <span class="absolute -top-5 -left-3 text-2xl">🍎</span>
+            Yiyi's Birthday-Page
+          </span>
+          <span
+            class="text-xs bg-white text-apple-red px-2 py-1 rounded-lg font-medium"
+            >25 of April</span
+          >
+        </div>
+      </div>
+
+      <!-- LAPTOP TOP (Screen) -->
+      <div
+        class="laptop-screen w-full max-w-[320px] bg-white border-[4px] border-apple-red rounded-2xl p-3 shadow-[0_4px_0_#A32D2D] mb-3 relative z-10"
+        id="screenFrame"
+      >
+        <!-- Screen content -->
+        <div
+          class="screen-display rounded-lg aspect-[4/3] border-[3px] border-apple-red relative overflow-hidden flex flex-col items-center justify-center p-4"
+          id="screenContent"
+        >
+          <!-- Clouds -->
+          <div
+            class="absolute top-[10%] left-[15%] w-10 h-3 bg-white rounded-full opacity-70"
+          ></div>
+          <div
+            class="absolute top-[18%] right-[12%] w-8 h-3 bg-white rounded-full opacity-70"
+          ></div>
+          <div
+            class="absolute top-[30%] left-[50%] w-6 h-2 bg-white rounded-full opacity-60"
+          ></div>
+
+          <!-- Lock icon -->
+          <div
+            class="w-10 h-10 bg-apple-red rounded-full flex items-center justify-center mb-2 border-[2px] border-white relative z-10"
+          >
+            <span class="text-white text-lg">🔒</span>
+          </div>
+
+          <p
+            class="text-white text-xs font-medium mb-2 relative z-10"
+            style="text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4)"
+          >
+            enter password ♡
+          </p>
+
+          <!-- Password input (styled as screen input) -->
+          <input
+            type="password"
+            id="passwordInput"
+            maxlength="20"
+            placeholder="••••••"
+            class="bg-white border-[2px] border-apple-red rounded-md px-3 py-1.5 text-center text-apple-red font-medium text-sm tracking-widest w-[140px] outline-none focus:border-apple-darkred relative z-10"
+          />
+
+          <p
+            id="errorMsg"
+            class="text-white text-[10px] mt-2 opacity-0 transition-opacity relative z-10"
+            style="text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4)"
+          >
+            access denied ♡ try again!
+          </p>
+        </div>
+
+        <!-- Camera dot -->
+        <div class="text-center mt-2">
+          <span
+            class="inline-block w-3 h-3 bg-apple-red rounded-full border-[1.5px] border-apple-darkred"
+          ></span>
+        </div>
+      </div>
+
+      <!-- LAPTOP BOTTOM (Keyboard) -->
+      <div
+        class="laptop-keyboard w-full max-w-[320px] bg-white border-[4px] border-apple-red rounded-2xl p-3 shadow-[0_4px_0_#A32D2D] relative z-10"
+      >
+        <!-- Keyboard grid -->
+        <div
+          class="bg-[#E8E5DC] border border-[#C9C6BC] rounded-md p-2 flex flex-col gap-[3px]"
+        >
+          <!-- Row 1: Numbers -->
+          <div class="flex gap-[3px] justify-center">
+            <div class="keyboard-key">1</div>
+            <div class="keyboard-key">2</div>
+            <div class="keyboard-key">3</div>
+            <div class="keyboard-key">4</div>
+            <div class="keyboard-key">5</div>
+            <div class="keyboard-key">6</div>
+            <div class="keyboard-key">7</div>
+            <div class="keyboard-key">8</div>
+            <div class="keyboard-key">9</div>
+            <div class="keyboard-key">0</div>
+          </div>
+
+          <!-- Row 2: QWERTY -->
+          <div class="flex gap-[3px] justify-center">
+            <div class="keyboard-key">Q</div>
+            <div class="keyboard-key">W</div>
+            <div class="keyboard-key">E</div>
+            <div class="keyboard-key">R</div>
+            <div class="keyboard-key">T</div>
+            <div class="keyboard-key">Y</div>
+            <div class="keyboard-key">U</div>
+            <div class="keyboard-key">I</div>
+            <div class="keyboard-key">O</div>
+            <div class="keyboard-key">P</div>
+          </div>
+
+          <!-- Row 3: ASDF -->
+          <div class="flex gap-[3px] justify-center">
+            <div class="keyboard-key-wide">⇪</div>
+            <div class="keyboard-key">A</div>
+            <div class="keyboard-key">S</div>
+            <div class="keyboard-key">D</div>
+            <div class="keyboard-key">F</div>
+            <div class="keyboard-key">G</div>
+            <div class="keyboard-key">H</div>
+            <div class="keyboard-key">J</div>
+            <div class="keyboard-key">K</div>
+            <div class="keyboard-key-wide">↵</div>
+          </div>
+
+          <!-- Row 4: ZXCV -->
+          <div class="flex gap-[3px] justify-center">
+            <div class="keyboard-key-wide">shift</div>
+            <div class="keyboard-key">Z</div>
+            <div class="keyboard-key">X</div>
+            <div class="keyboard-key">C</div>
+            <div class="keyboard-key">V</div>
+            <div class="keyboard-key">B</div>
+            <div class="keyboard-key">N</div>
+            <div class="keyboard-key">M</div>
+            <div class="keyboard-key-wide">shift</div>
+          </div>
+
+          <!-- Row 5: Space -->
+          <div class="flex gap-[3px] justify-center">
+            <div class="keyboard-key-mid">ctrl</div>
+            <div class="keyboard-key-mid">alt</div>
+            <div class="keyboard-space"></div>
+            <div class="keyboard-key-mid">alt</div>
+            <div class="keyboard-key-mid">ctrl</div>
+          </div>
+        </div>
+
+        <!-- Trackpad -->
+        <div class="text-center mt-2">
+          <div
+            class="inline-block bg-apple-pink border-[1.5px] border-apple-red w-14 h-6 rounded"
+          ></div>
+        </div>
+      </div>
+
+      <!-- Unlock button -->
+      <button
+        id="unlockBtn"
+        class="mt-4 bg-apple-red text-white border-[2px] border-white px-6 py-2 rounded-2xl text-sm font-medium shadow-[0_3px_0_#A32D2D] active:translate-y-[2px] active:shadow-[0_1px_0_#A32D2D] transition-all relative z-10 font-bubbly"
+      >
+        unlock ♡
+      </button>
+
+      <!-- Hint -->
+      <p class="mt-3 text-xs text-lime-leaf opacity-70 relative z-10">
+        <span class="italic">psst... clue: your birthday ♡</span>
+      </p>
+
+      <!-- Floating sparkles -->
+      <div class="sparkle sparkle-1">✨</div>
+      <div class="sparkle sparkle-2">♡</div>
+      <div class="sparkle sparkle-3">★</div>
+      <div class="sparkle sparkle-4">✦</div>
+    </div>
+
+    <!-- Booting screen (hidden by default) -->
+    <div
+      id="bootingScreen"
+      class="fixed inset-0 bg-black z-50 hidden flex-col items-center justify-center"
+    >
+      <p class="text-apple-red font-bubbly text-2xl mb-4 italic">welcome ♡</p>
+      <div class="w-48 h-2 bg-gray-800 rounded-full overflow-hidden">
+        <div
+          id="bootBar"
+          class="h-full bg-apple-red w-0 transition-all duration-[2000ms]"
+        ></div>
+      </div>
+      <p class="text-white/70 text-xs mt-2">booting Yiyi's Birthday-Page...</p>
+    </div>
+
+    <script src="assets/js/password.js"></script>
+  </body>
+</html>
